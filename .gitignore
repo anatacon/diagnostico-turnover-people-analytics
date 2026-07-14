@@ -1,0 +1,8 @@
+# Ignorar pastas temporárias do Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Ignorar arquivos gerados pelo script Python (banco e tabelas finais)
+data/db_techsolutions_hr.db
+data/dim_colaboradores.csv
+data/fato_engajamento.csv

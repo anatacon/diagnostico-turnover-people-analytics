@@ -1,0 +1,801 @@
+ID_Colaborador,Idade,Genero,Departamento,Tempo_de_Casa_Anos,Hora_Extra,Salario_Mensal,Satisfacao_Trabalho,Desligado
+EMP_001,56,Masculino,Tecnologia,3,Não,9217,4,0
+EMP_002,46,Masculino,Suporte Cliente,9,Não,4390,4,0
+EMP_003,32,Feminino,Tecnologia,9,Sim,10572,1,1
+EMP_004,25,Feminino,Tecnologia,4,Não,8567,5,0
+EMP_005,38,Masculino,Tecnologia,4,Não,10286,3,0
+EMP_006,56,Masculino,Tecnologia,8,Não,9366,4,0
+EMP_007,36,Masculino,Vendas,2,Não,5621,4,0
+EMP_008,40,Masculino,Vendas,9,Não,8291,4,0
+EMP_009,28,Masculino,Tecnologia,6,Não,8788,4,0
+EMP_010,28,Masculino,Tecnologia,9,Não,11371,4,1
+EMP_011,41,Masculino,Vendas,8,Não,6306,3,0
+EMP_012,53,Masculino,Tecnologia,7,Sim,9687,1,1
+EMP_013,57,Masculino,RH,1,Não,5504,2,1
+EMP_014,41,Masculino,Vendas,3,Sim,7808,1,1
+EMP_015,20,Masculino,Tecnologia,2,Sim,10521,4,1
+EMP_016,39,Masculino,Tecnologia,5,Não,8516,5,0
+EMP_017,19,Masculino,Suporte Cliente,5,Sim,3952,2,1
+EMP_018,41,Feminino,Vendas,5,Sim,7451,2,0
+EMP_019,47,Feminino,Tecnologia,4,Sim,7571,1,1
+EMP_020,55,Feminino,Suporte Cliente,5,Não,4690,4,0
+EMP_021,19,Feminino,RH,3,Não,7261,3,0
+EMP_022,38,Masculino,Tecnologia,1,Não,8791,4,0
+EMP_023,50,Masculino,Tecnologia,5,Não,8844,3,0
+EMP_024,29,Masculino,Tecnologia,9,Não,9654,5,1
+EMP_025,39,Feminino,Suporte Cliente,9,Sim,6303,3,1
+EMP_026,42,Feminino,Tecnologia,4,Não,10613,3,0
+EMP_027,44,Masculino,Vendas,3,Não,8273,5,0
+EMP_028,59,Masculino,RH,1,Não,4882,4,0
+EMP_029,45,Masculino,Tecnologia,2,Sim,7638,2,1
+EMP_030,33,Masculino,Tecnologia,8,Não,10162,4,0
+EMP_031,32,Feminino,Vendas,1,Não,8254,4,0
+EMP_032,20,Feminino,Tecnologia,8,Sim,10410,3,1
+EMP_033,54,Masculino,Tecnologia,7,Não,9820,3,0
+EMP_034,24,Feminino,Tecnologia,8,Sim,9004,1,1
+EMP_035,38,Feminino,Vendas,6,Sim,6963,1,1
+EMP_036,26,Masculino,Tecnologia,9,Não,10053,2,0
+EMP_037,56,Masculino,RH,3,Sim,4732,2,1
+EMP_038,35,Masculino,Vendas,10,Não,6248,5,0
+EMP_039,21,Masculino,RH,4,Não,7924,4,0
+EMP_040,42,Masculino,Tecnologia,6,Sim,7923,3,0
+EMP_041,31,Masculino,Suporte Cliente,8,Não,6478,3,0
+EMP_042,26,Masculino,Suporte Cliente,5,Sim,4591,1,0
+EMP_043,43,Masculino,Tecnologia,3,Sim,7889,3,0
+EMP_044,19,Feminino,Tecnologia,6,Sim,7841,4,0
+EMP_045,37,Masculino,Suporte Cliente,4,Sim,3945,3,0
+EMP_046,45,Masculino,Tecnologia,9,Sim,8113,3,0
+EMP_047,24,Masculino,Tecnologia,3,Não,7992,4,0
+EMP_048,25,Feminino,Tecnologia,4,Não,7691,2,0
+EMP_049,52,Masculino,Suporte Cliente,7,Sim,3498,1,1
+EMP_050,31,Masculino,Suporte Cliente,7,Não,3821,4,0
+EMP_051,34,Feminino,Suporte Cliente,4,Não,4735,3,0
+EMP_052,53,Feminino,Tecnologia,6,Não,8756,5,0
+EMP_053,57,Feminino,Suporte Cliente,3,Não,4968,2,0
+EMP_054,21,Masculino,Vendas,6,Sim,4726,3,0
+EMP_055,19,Masculino,Tecnologia,2,Sim,8894,1,1
+EMP_056,23,Feminino,Vendas,8,Não,6686,3,0
+EMP_057,59,Feminino,Tecnologia,2,Não,10403,4,0
+EMP_058,21,Feminino,Tecnologia,7,Sim,8316,1,1
+EMP_059,46,Feminino,Tecnologia,9,Não,10720,3,0
+EMP_060,35,Masculino,Tecnologia,1,Não,10686,5,0
+EMP_061,43,Feminino,Tecnologia,8,Não,8973,4,0
+EMP_062,51,Masculino,Tecnologia,7,Não,8586,3,0
+EMP_063,27,Masculino,Vendas,6,Não,4603,4,0
+EMP_064,53,Masculino,Tecnologia,6,Não,9374,4,0
+EMP_065,31,Masculino,Vendas,6,Não,5370,5,0
+EMP_066,48,Masculino,Vendas,9,Não,5167,5,0
+EMP_067,32,Masculino,Tecnologia,2,Sim,9542,4,0
+EMP_068,25,Feminino,Tecnologia,1,Não,7772,5,0
+EMP_069,31,Masculino,Tecnologia,6,Não,8529,5,0
+EMP_070,40,Feminino,Tecnologia,10,Sim,10718,1,1
+EMP_071,57,Masculino,Tecnologia,8,Não,9731,4,0
+EMP_072,38,Masculino,Suporte Cliente,3,Não,4051,4,0
+EMP_073,33,Masculino,Tecnologia,10,Não,9073,2,0
+EMP_074,35,Masculino,Tecnologia,1,Sim,10690,1,1
+EMP_075,41,Masculino,Vendas,9,Sim,4792,3,1
+EMP_076,43,Masculino,Tecnologia,1,Não,10942,2,0
+EMP_077,42,Masculino,Tecnologia,3,Sim,10815,1,1
+EMP_078,58,Feminino,Tecnologia,8,Não,11151,4,0
+EMP_079,46,Masculino,Tecnologia,3,Não,11297,4,0
+EMP_080,32,Feminino,Tecnologia,4,Sim,10789,1,1
+EMP_081,18,Masculino,Tecnologia,8,Não,9724,4,0
+EMP_082,42,Feminino,Suporte Cliente,1,Não,6370,4,0
+EMP_083,24,Feminino,Suporte Cliente,6,Não,6747,4,0
+EMP_084,26,Feminino,Tecnologia,1,Não,9605,3,0
+EMP_085,41,Masculino,RH,1,Não,5292,3,0
+EMP_086,18,Masculino,Vendas,8,Não,4807,4,0
+EMP_087,25,Masculino,Vendas,4,Não,8141,4,0
+EMP_088,41,Feminino,Vendas,1,Não,7859,2,1
+EMP_089,28,Feminino,Tecnologia,10,Não,8476,4,0
+EMP_090,34,Feminino,Suporte Cliente,7,Não,6176,3,0
+EMP_091,25,Masculino,Vendas,5,Não,5751,4,0
+EMP_092,52,Feminino,Suporte Cliente,5,Não,4270,4,0
+EMP_093,52,Feminino,Vendas,1,Sim,7247,1,1
+EMP_094,50,Masculino,RH,10,Não,5517,5,0
+EMP_095,22,Masculino,Tecnologia,6,Sim,9630,3,0
+EMP_096,59,Feminino,Vendas,9,Sim,5709,4,0
+EMP_097,56,Feminino,Tecnologia,9,Sim,9799,2,1
+EMP_098,58,Feminino,Vendas,8,Não,5878,4,0
+EMP_099,45,Masculino,Vendas,5,Não,6273,4,0
+EMP_100,24,Feminino,Tecnologia,1,Não,11443,4,0
+EMP_101,26,Masculino,Suporte Cliente,9,Não,4719,4,0
+EMP_102,25,Masculino,Tecnologia,1,Não,9542,4,0
+EMP_103,29,Masculino,Tecnologia,8,Não,8295,2,1
+EMP_104,51,Feminino,Tecnologia,5,Não,8396,2,1
+EMP_105,50,Feminino,Tecnologia,3,Não,9461,4,1
+EMP_106,40,Masculino,Vendas,7,Sim,4709,3,1
+EMP_107,41,Masculino,Tecnologia,7,Não,10363,4,0
+EMP_108,54,Feminino,Vendas,9,Não,8379,3,0
+EMP_109,52,Masculino,Vendas,7,Não,7156,5,0
+EMP_110,57,Feminino,Tecnologia,3,Sim,9994,3,1
+EMP_111,39,Masculino,Vendas,1,Não,7007,5,0
+EMP_112,44,Masculino,Tecnologia,8,Sim,8467,1,1
+EMP_113,52,Masculino,Tecnologia,3,Não,7971,5,0
+EMP_114,18,Masculino,Vendas,8,Não,8291,5,0
+EMP_115,52,Feminino,Tecnologia,8,Não,9917,4,0
+EMP_116,54,Masculino,Vendas,5,Sim,7447,2,1
+EMP_117,31,Masculino,RH,1,Não,7563,5,0
+EMP_118,20,Feminino,Tecnologia,10,Não,8422,4,0
+EMP_119,18,Masculino,Suporte Cliente,7,Não,3136,4,0
+EMP_120,22,Masculino,Tecnologia,10,Não,7866,3,0
+EMP_121,43,Feminino,Vendas,5,Sim,7459,3,1
+EMP_122,31,Feminino,Tecnologia,8,Não,7683,5,0
+EMP_123,56,Masculino,RH,9,Não,7659,4,0
+EMP_124,44,Feminino,Tecnologia,7,Não,10858,4,0
+EMP_125,26,Feminino,Suporte Cliente,7,Sim,5519,1,1
+EMP_126,32,Masculino,Suporte Cliente,1,Não,4398,4,0
+EMP_127,32,Masculino,Vendas,4,Não,7201,4,0
+EMP_128,43,Feminino,Vendas,2,Não,7296,3,0
+EMP_129,59,Feminino,Tecnologia,2,Sim,8036,1,1
+EMP_130,30,Masculino,Tecnologia,2,Não,11082,2,0
+EMP_131,49,Feminino,Suporte Cliente,4,Sim,5849,1,1
+EMP_132,56,Feminino,Suporte Cliente,1,Sim,4602,3,0
+EMP_133,49,Masculino,Tecnologia,4,Sim,8773,2,1
+EMP_134,21,Masculino,Vendas,2,Não,7467,5,0
+EMP_135,47,Masculino,Suporte Cliente,5,Não,5557,5,0
+EMP_136,54,Feminino,Vendas,3,Não,7177,5,0
+EMP_137,40,Masculino,Suporte Cliente,8,Sim,6049,1,1
+EMP_138,56,Feminino,Tecnologia,4,Não,8596,3,0
+EMP_139,32,Feminino,Tecnologia,1,Não,8805,3,0
+EMP_140,46,Feminino,Vendas,1,Não,5415,4,0
+EMP_141,53,Masculino,Tecnologia,10,Não,10931,5,0
+EMP_142,30,Feminino,Tecnologia,3,Sim,10581,1,1
+EMP_143,49,Masculino,Tecnologia,9,Não,10782,5,0
+EMP_144,24,Feminino,Vendas,7,Sim,8406,2,1
+EMP_145,39,Masculino,Tecnologia,2,Não,7651,5,0
+EMP_146,45,Masculino,Suporte Cliente,9,Sim,4028,1,1
+EMP_147,19,Feminino,Vendas,10,Sim,5718,4,1
+EMP_148,59,Masculino,Vendas,2,Não,6477,4,1
+EMP_149,23,Masculino,Vendas,3,Não,7854,3,0
+EMP_150,45,Feminino,Tecnologia,10,Sim,10011,3,1
+EMP_151,45,Feminino,Tecnologia,2,Não,10684,4,0
+EMP_152,37,Feminino,Tecnologia,3,Não,7770,5,0
+EMP_153,47,Feminino,Vendas,6,Sim,5686,4,0
+EMP_154,28,Masculino,Tecnologia,9,Não,7959,5,0
+EMP_155,45,Masculino,Tecnologia,9,Sim,7604,3,0
+EMP_156,42,Masculino,Tecnologia,7,Não,11264,4,0
+EMP_157,56,Masculino,RH,3,Não,7627,2,1
+EMP_158,50,Feminino,Vendas,4,Sim,7853,2,1
+EMP_159,18,Feminino,Tecnologia,6,Sim,9210,3,0
+EMP_160,44,Masculino,Tecnologia,5,Não,9709,5,0
+EMP_161,30,Masculino,Tecnologia,2,Não,9898,5,0
+EMP_162,58,Feminino,Tecnologia,6,Não,7933,4,0
+EMP_163,20,Masculino,Tecnologia,3,Não,10399,3,0
+EMP_164,56,Feminino,RH,8,Não,4139,3,0
+EMP_165,23,Masculino,Vendas,2,Sim,5994,2,1
+EMP_166,25,Feminino,Vendas,1,Não,7703,3,0
+EMP_167,44,Masculino,Tecnologia,9,Não,7586,4,0
+EMP_168,26,Feminino,Tecnologia,3,Sim,9211,1,1
+EMP_169,54,Feminino,Vendas,1,Sim,6730,1,1
+EMP_170,50,Feminino,Vendas,7,Sim,6915,2,1
+EMP_171,59,Feminino,Vendas,10,Não,4628,4,0
+EMP_172,41,Feminino,Suporte Cliente,5,Não,4269,3,0
+EMP_173,32,Feminino,Vendas,5,Sim,8172,2,1
+EMP_174,49,Masculino,Tecnologia,1,Não,9101,5,0
+EMP_175,49,Feminino,Vendas,9,Sim,5169,3,1
+EMP_176,41,Feminino,Tecnologia,7,Não,11470,3,0
+EMP_177,58,Masculino,Vendas,8,Sim,7949,1,1
+EMP_178,29,Feminino,Tecnologia,9,Não,7648,4,0
+EMP_179,56,Feminino,Vendas,6,Não,5484,4,0
+EMP_180,19,Feminino,Suporte Cliente,5,Não,3851,5,0
+EMP_181,20,Masculino,Vendas,6,Não,5956,5,0
+EMP_182,54,Masculino,Tecnologia,2,Sim,8127,1,0
+EMP_183,34,Feminino,Suporte Cliente,4,Não,6797,3,0
+EMP_184,19,Feminino,Tecnologia,3,Sim,8992,3,0
+EMP_185,19,Masculino,Tecnologia,7,Sim,9993,2,1
+EMP_186,45,Feminino,Tecnologia,9,Não,9544,4,0
+EMP_187,40,Feminino,Tecnologia,5,Sim,11052,1,1
+EMP_188,54,Masculino,Tecnologia,6,Sim,8383,2,1
+EMP_189,49,Feminino,RH,10,Não,6341,5,0
+EMP_190,50,Masculino,Tecnologia,2,Não,9288,5,0
+EMP_191,18,Masculino,Tecnologia,3,Não,10714,4,0
+EMP_192,36,Masculino,Tecnologia,3,Sim,7749,2,0
+EMP_193,19,Feminino,Tecnologia,9,Sim,10425,2,1
+EMP_194,43,Masculino,Vendas,7,Não,5447,2,0
+EMP_195,49,Masculino,Tecnologia,8,Sim,8474,1,1
+EMP_196,23,Masculino,RH,10,Sim,5325,1,1
+EMP_197,49,Masculino,Vendas,9,Não,7596,4,0
+EMP_198,21,Feminino,Tecnologia,6,Não,10336,4,0
+EMP_199,28,Masculino,Vendas,4,Não,5483,4,0
+EMP_200,34,Masculino,Tecnologia,1,Sim,8388,1,1
+EMP_201,55,Feminino,Vendas,8,Sim,7437,3,0
+EMP_202,41,Masculino,Tecnologia,7,Não,11472,4,0
+EMP_203,22,Masculino,Suporte Cliente,2,Sim,5117,1,1
+EMP_204,51,Masculino,Tecnologia,8,Não,10172,5,0
+EMP_205,23,Masculino,Tecnologia,5,Não,8374,5,0
+EMP_206,39,Masculino,Suporte Cliente,7,Não,6183,4,0
+EMP_207,28,Masculino,Suporte Cliente,4,Sim,6435,2,1
+EMP_208,33,Masculino,Vendas,5,Sim,5826,1,1
+EMP_209,50,Feminino,Tecnologia,8,Não,7970,3,0
+EMP_210,26,Masculino,Vendas,1,Não,6487,5,0
+EMP_211,23,Feminino,RH,1,Não,4090,4,0
+EMP_212,33,Feminino,Suporte Cliente,4,Sim,3529,1,0
+EMP_213,46,Masculino,Tecnologia,3,Sim,8160,1,0
+EMP_214,20,Feminino,Suporte Cliente,10,Não,3738,5,0
+EMP_215,37,Masculino,Tecnologia,2,Não,10273,4,0
+EMP_216,53,Feminino,Tecnologia,3,Não,8371,4,0
+EMP_217,36,Masculino,Vendas,1,Sim,6186,2,1
+EMP_218,43,Masculino,Suporte Cliente,1,Não,3191,5,0
+EMP_219,20,Masculino,Vendas,6,Não,6486,4,0
+EMP_220,36,Feminino,Suporte Cliente,5,Não,6623,5,0
+EMP_221,37,Masculino,Suporte Cliente,8,Não,6313,3,0
+EMP_222,49,Feminino,Tecnologia,2,Sim,9685,3,0
+EMP_223,24,Masculino,Vendas,4,Não,4844,4,0
+EMP_224,58,Feminino,Tecnologia,8,Sim,10751,2,0
+EMP_225,50,Masculino,Vendas,6,Não,5508,5,0
+EMP_226,57,Feminino,Tecnologia,1,Não,11283,4,0
+EMP_227,56,Masculino,Vendas,4,Não,7050,4,0
+EMP_228,35,Masculino,RH,1,Não,4202,4,0
+EMP_229,57,Masculino,Tecnologia,2,Sim,8072,1,0
+EMP_230,18,Masculino,Tecnologia,5,Não,7691,5,0
+EMP_231,28,Feminino,Tecnologia,8,Não,9552,3,0
+EMP_232,45,Masculino,Tecnologia,8,Sim,9413,4,0
+EMP_233,42,Feminino,Tecnologia,3,Sim,10808,1,1
+EMP_234,40,Masculino,Tecnologia,4,Não,9216,5,0
+EMP_235,48,Masculino,Suporte Cliente,10,Sim,3310,1,0
+EMP_236,47,Masculino,Tecnologia,6,Não,10096,4,0
+EMP_237,59,Masculino,RH,10,Não,6103,3,0
+EMP_238,52,Feminino,Suporte Cliente,3,Não,3442,4,0
+EMP_239,24,Masculino,Vendas,2,Sim,5760,1,1
+EMP_240,33,Masculino,RH,6,Não,4869,4,0
+EMP_241,43,Feminino,Vendas,5,Não,8432,3,0
+EMP_242,19,Feminino,Suporte Cliente,10,Sim,6268,3,0
+EMP_243,18,Masculino,Tecnologia,5,Não,8084,3,0
+EMP_244,29,Masculino,Suporte Cliente,10,Não,4594,3,0
+EMP_245,22,Feminino,Suporte Cliente,5,Não,5799,2,0
+EMP_246,54,Masculino,Suporte Cliente,10,Sim,4537,1,1
+EMP_247,49,Masculino,Suporte Cliente,5,Não,6520,3,1
+EMP_248,26,Masculino,Tecnologia,3,Sim,7859,1,0
+EMP_249,58,Feminino,Vendas,7,Sim,6223,3,0
+EMP_250,52,Feminino,Tecnologia,6,Não,10366,3,0
+EMP_251,36,Masculino,Vendas,4,Não,6577,2,1
+EMP_252,33,Masculino,Tecnologia,2,Sim,9302,3,0
+EMP_253,20,Masculino,Tecnologia,9,Sim,9511,1,1
+EMP_254,37,Feminino,RH,1,Sim,6155,1,1
+EMP_255,41,Masculino,Tecnologia,4,Sim,8343,2,1
+EMP_256,50,Masculino,Suporte Cliente,1,Sim,4625,1,1
+EMP_257,41,Feminino,Vendas,6,Sim,7264,2,1
+EMP_258,28,Masculino,Suporte Cliente,4,Não,3890,5,0
+EMP_259,25,Feminino,Suporte Cliente,5,Não,4991,4,0
+EMP_260,53,Masculino,Tecnologia,5,Não,9482,5,1
+EMP_261,55,Masculino,Tecnologia,9,Não,8459,4,0
+EMP_262,57,Masculino,Suporte Cliente,1,Sim,4468,2,0
+EMP_263,37,Feminino,Vendas,2,Não,7440,4,0
+EMP_264,52,Feminino,Tecnologia,6,Não,8961,5,0
+EMP_265,42,Feminino,Tecnologia,5,Não,8231,4,0
+EMP_266,52,Masculino,Vendas,7,Não,8461,2,1
+EMP_267,42,Feminino,Tecnologia,3,Não,8105,5,0
+EMP_268,46,Masculino,Vendas,3,Não,7004,5,0
+EMP_269,35,Masculino,Vendas,10,Sim,5114,1,1
+EMP_270,35,Feminino,Vendas,2,Não,8306,4,0
+EMP_271,19,Masculino,RH,3,Não,6745,3,0
+EMP_272,52,Masculino,Tecnologia,10,Não,9504,5,1
+EMP_273,33,Masculino,RH,1,Não,5719,3,0
+EMP_274,58,Masculino,Tecnologia,5,Sim,11066,2,1
+EMP_275,53,Masculino,Tecnologia,5,Não,8173,5,1
+EMP_276,50,Feminino,Tecnologia,7,Não,8770,4,0
+EMP_277,21,Masculino,Tecnologia,4,Não,10090,4,0
+EMP_278,50,Feminino,Vendas,3,Não,6087,4,0
+EMP_279,31,Feminino,Tecnologia,1,Sim,10404,1,1
+EMP_280,38,Masculino,Vendas,8,Não,6111,4,0
+EMP_281,37,Masculino,Tecnologia,3,Não,8396,3,0
+EMP_282,25,Masculino,Tecnologia,2,Não,8962,4,0
+EMP_283,24,Feminino,Vendas,4,Não,4777,3,0
+EMP_284,20,Masculino,Vendas,3,Não,5051,4,0
+EMP_285,34,Feminino,Suporte Cliente,1,Não,4636,5,0
+EMP_286,50,Masculino,Tecnologia,3,Sim,9658,3,0
+EMP_287,29,Feminino,Vendas,2,Não,6932,4,0
+EMP_288,39,Masculino,RH,8,Não,7904,3,0
+EMP_289,39,Masculino,Vendas,6,Não,5260,4,0
+EMP_290,47,Feminino,Tecnologia,9,Não,10762,5,0
+EMP_291,55,Feminino,RH,8,Não,7561,3,0
+EMP_292,55,Masculino,Vendas,10,Sim,7241,1,1
+EMP_293,25,Feminino,Vendas,3,Não,5949,4,0
+EMP_294,44,Masculino,Vendas,5,Sim,4904,3,1
+EMP_295,44,Feminino,Tecnologia,7,Não,8858,5,0
+EMP_296,51,Feminino,Vendas,5,Sim,5732,2,1
+EMP_297,38,Masculino,Tecnologia,8,Sim,7521,1,0
+EMP_298,47,Masculino,Vendas,5,Não,5177,2,0
+EMP_299,50,Masculino,Tecnologia,1,Sim,10158,4,1
+EMP_300,45,Masculino,RH,5,Não,6028,4,0
+EMP_301,50,Feminino,Suporte Cliente,4,Não,4231,2,1
+EMP_302,22,Masculino,Tecnologia,6,Sim,9555,1,1
+EMP_303,36,Masculino,Tecnologia,3,Não,10249,4,1
+EMP_304,21,Feminino,Tecnologia,5,Não,11258,4,0
+EMP_305,52,Feminino,Tecnologia,2,Não,9308,4,0
+EMP_306,34,Masculino,Tecnologia,6,Sim,8028,2,0
+EMP_307,45,Masculino,Vendas,6,Sim,6537,2,1
+EMP_308,47,Masculino,Suporte Cliente,5,Sim,5649,4,0
+EMP_309,46,Masculino,Tecnologia,6,Sim,9176,1,1
+EMP_310,23,Feminino,Vendas,7,Sim,5156,1,1
+EMP_311,52,Masculino,Tecnologia,5,Não,7665,5,0
+EMP_312,58,Feminino,Tecnologia,1,Não,8348,2,0
+EMP_313,54,Masculino,Suporte Cliente,8,Não,3495,4,0
+EMP_314,41,Feminino,Tecnologia,4,Não,8089,4,0
+EMP_315,46,Feminino,Suporte Cliente,9,Sim,3428,4,1
+EMP_316,48,Feminino,Vendas,10,Sim,7321,2,0
+EMP_317,52,Masculino,Tecnologia,6,Sim,7662,2,1
+EMP_318,50,Masculino,Tecnologia,1,Sim,9913,1,0
+EMP_319,38,Masculino,Vendas,3,Não,8097,2,1
+EMP_320,49,Feminino,Vendas,3,Não,5762,3,0
+EMP_321,40,Feminino,Suporte Cliente,10,Não,3071,4,0
+EMP_322,50,Feminino,Vendas,4,Não,8016,4,0
+EMP_323,20,Feminino,Tecnologia,6,Não,8154,3,0
+EMP_324,35,Feminino,Vendas,7,Não,8393,3,0
+EMP_325,42,Masculino,Vendas,10,Sim,8080,3,0
+EMP_326,59,Feminino,Vendas,4,Não,8366,5,0
+EMP_327,48,Masculino,RH,6,Não,4268,2,0
+EMP_328,20,Masculino,Suporte Cliente,1,Sim,4776,1,1
+EMP_329,57,Masculino,RH,8,Não,6462,4,0
+EMP_330,41,Masculino,Tecnologia,7,Não,8768,3,0
+EMP_331,49,Masculino,Vendas,9,Não,5515,4,0
+EMP_332,39,Feminino,Tecnologia,3,Não,10222,4,0
+EMP_333,40,Masculino,Tecnologia,2,Sim,8583,1,1
+EMP_334,19,Feminino,Suporte Cliente,1,Não,3005,5,0
+EMP_335,44,Masculino,Vendas,3,Não,8280,4,0
+EMP_336,59,Masculino,Tecnologia,5,Não,8481,4,0
+EMP_337,19,Masculino,Vendas,2,Sim,7117,1,0
+EMP_338,43,Masculino,Tecnologia,3,Não,11388,4,0
+EMP_339,34,Feminino,Tecnologia,4,Não,7906,4,0
+EMP_340,57,Masculino,Tecnologia,7,Não,10788,3,0
+EMP_341,50,Feminino,Tecnologia,3,Não,9453,3,0
+EMP_342,26,Masculino,Tecnologia,9,Não,9573,3,0
+EMP_343,56,Feminino,Tecnologia,8,Não,11386,5,0
+EMP_344,46,Feminino,Suporte Cliente,4,Não,6076,3,0
+EMP_345,59,Feminino,Suporte Cliente,1,Sim,3985,1,1
+EMP_346,43,Masculino,RH,1,Não,7603,4,0
+EMP_347,52,Masculino,Suporte Cliente,1,Sim,3389,2,0
+EMP_348,42,Masculino,Tecnologia,1,Não,8209,3,0
+EMP_349,41,Feminino,Tecnologia,8,Sim,10118,1,1
+EMP_350,30,Masculino,Tecnologia,3,Sim,8971,2,1
+EMP_351,24,Masculino,Vendas,6,Sim,5253,1,1
+EMP_352,53,Feminino,Suporte Cliente,3,Sim,5193,1,1
+EMP_353,37,Masculino,Vendas,5,Não,5911,2,0
+EMP_354,18,Feminino,Suporte Cliente,7,Não,5832,4,0
+EMP_355,25,Masculino,Tecnologia,2,Não,8772,5,1
+EMP_356,33,Masculino,Tecnologia,6,Sim,8025,1,0
+EMP_357,31,Feminino,Tecnologia,6,Sim,8985,1,1
+EMP_358,29,Masculino,Suporte Cliente,3,Sim,5060,3,0
+EMP_359,40,Feminino,Tecnologia,6,Sim,10450,2,1
+EMP_360,32,Masculino,Tecnologia,10,Não,9931,5,0
+EMP_361,45,Masculino,Vendas,10,Sim,5055,2,1
+EMP_362,51,Feminino,Tecnologia,5,Não,10434,5,0
+EMP_363,19,Feminino,Vendas,2,Sim,7970,1,1
+EMP_364,49,Feminino,Tecnologia,9,Sim,7518,2,1
+EMP_365,40,Masculino,Tecnologia,8,Não,8074,4,0
+EMP_366,39,Feminino,Tecnologia,3,Não,11062,4,0
+EMP_367,42,Masculino,Vendas,8,Sim,7298,2,1
+EMP_368,39,Masculino,Vendas,9,Sim,5503,2,1
+EMP_369,39,Feminino,Tecnologia,3,Não,9966,4,0
+EMP_370,59,Masculino,Vendas,3,Sim,7908,2,0
+EMP_371,23,Feminino,Vendas,2,Sim,6966,1,1
+EMP_372,32,Masculino,Vendas,8,Não,6438,4,0
+EMP_373,54,Masculino,RH,10,Não,5939,5,0
+EMP_374,50,Masculino,Tecnologia,1,Não,9135,3,0
+EMP_375,25,Feminino,Tecnologia,8,Não,9198,4,0
+EMP_376,22,Feminino,Vendas,7,Não,8499,5,0
+EMP_377,56,Feminino,Tecnologia,7,Não,9669,4,0
+EMP_378,21,Feminino,Suporte Cliente,3,Não,3431,5,0
+EMP_379,23,Feminino,Tecnologia,1,Não,9591,5,0
+EMP_380,49,Feminino,Vendas,4,Sim,6395,4,0
+EMP_381,47,Masculino,Vendas,9,Não,6443,3,0
+EMP_382,52,Masculino,Vendas,5,Não,5840,2,0
+EMP_383,57,Masculino,Tecnologia,1,Não,9928,5,0
+EMP_384,33,Feminino,Suporte Cliente,5,Não,3144,5,0
+EMP_385,30,Feminino,Vendas,8,Não,7898,3,0
+EMP_386,59,Masculino,Vendas,8,Sim,6910,2,0
+EMP_387,47,Feminino,Vendas,5,Não,5573,2,1
+EMP_388,36,Feminino,RH,9,Sim,5088,2,0
+EMP_389,34,Masculino,Vendas,1,Sim,6902,3,1
+EMP_390,36,Feminino,Suporte Cliente,4,Sim,3799,4,1
+EMP_391,45,Feminino,Tecnologia,3,Não,10735,4,0
+EMP_392,43,Masculino,Tecnologia,2,Sim,10712,3,0
+EMP_393,54,Feminino,Vendas,8,Não,7373,4,1
+EMP_394,43,Masculino,Vendas,7,Não,5651,4,0
+EMP_395,40,Feminino,Tecnologia,9,Sim,9945,1,1
+EMP_396,26,Feminino,Suporte Cliente,2,Não,4956,4,0
+EMP_397,29,Feminino,Tecnologia,4,Não,10427,5,0
+EMP_398,18,Masculino,Tecnologia,6,Sim,7962,1,1
+EMP_399,18,Feminino,Vendas,3,Não,6274,3,0
+EMP_400,51,Feminino,RH,8,Sim,6045,3,1
+EMP_401,49,Masculino,Suporte Cliente,3,Não,6907,2,1
+EMP_402,42,Feminino,Vendas,2,Não,5307,4,0
+EMP_403,57,Masculino,RH,3,Não,4186,5,0
+EMP_404,18,Feminino,Tecnologia,6,Não,9243,2,0
+EMP_405,33,Masculino,Tecnologia,2,Sim,8231,2,1
+EMP_406,56,Masculino,Tecnologia,8,Sim,9435,1,1
+EMP_407,22,Masculino,Suporte Cliente,1,Não,4213,2,0
+EMP_408,39,Feminino,Tecnologia,7,Não,8911,4,0
+EMP_409,46,Masculino,Vendas,2,Não,4928,3,0
+EMP_410,20,Feminino,Tecnologia,10,Não,10405,4,0
+EMP_411,29,Masculino,Suporte Cliente,6,Não,4307,5,0
+EMP_412,43,Masculino,Vendas,2,Não,8435,4,0
+EMP_413,33,Masculino,Tecnologia,2,Sim,9784,1,1
+EMP_414,54,Feminino,Tecnologia,10,Não,8717,5,0
+EMP_415,39,Masculino,Tecnologia,8,Não,8810,4,0
+EMP_416,46,Feminino,Tecnologia,2,Sim,8270,3,0
+EMP_417,31,Feminino,RH,7,Não,4757,2,1
+EMP_418,45,Feminino,Vendas,3,Não,4635,2,1
+EMP_419,22,Masculino,Vendas,8,Não,5291,2,1
+EMP_420,47,Masculino,Vendas,7,Sim,8354,1,1
+EMP_421,22,Feminino,Suporte Cliente,8,Não,3170,4,0
+EMP_422,29,Masculino,Tecnologia,7,Não,9706,5,0
+EMP_423,33,Feminino,Vendas,6,Não,6748,4,0
+EMP_424,43,Masculino,Suporte Cliente,7,Sim,6558,1,1
+EMP_425,43,Feminino,Suporte Cliente,5,Sim,4580,2,0
+EMP_426,38,Feminino,Suporte Cliente,7,Não,3961,3,0
+EMP_427,56,Feminino,Suporte Cliente,1,Não,6847,4,0
+EMP_428,53,Masculino,Vendas,1,Não,7130,4,0
+EMP_429,50,Feminino,Suporte Cliente,9,Não,6575,5,0
+EMP_430,47,Masculino,Tecnologia,5,Sim,8375,1,1
+EMP_431,54,Masculino,Suporte Cliente,5,Não,5418,3,0
+EMP_432,40,Feminino,Tecnologia,3,Sim,7602,1,1
+EMP_433,27,Feminino,Suporte Cliente,5,Não,4001,5,0
+EMP_434,22,Feminino,Tecnologia,3,Não,8648,5,0
+EMP_435,53,Feminino,Vendas,9,Não,7884,4,0
+EMP_436,51,Masculino,Tecnologia,9,Não,10523,5,0
+EMP_437,48,Masculino,RH,6,Não,6845,2,0
+EMP_438,27,Feminino,RH,1,Sim,5481,3,0
+EMP_439,36,Masculino,Vendas,7,Sim,7801,1,0
+EMP_440,49,Masculino,Vendas,7,Não,5157,4,0
+EMP_441,18,Masculino,Vendas,10,Não,7429,5,0
+EMP_442,22,Masculino,Tecnologia,10,Sim,8720,2,1
+EMP_443,21,Masculino,Suporte Cliente,4,Não,6956,4,0
+EMP_444,33,Masculino,Vendas,8,Não,7280,4,0
+EMP_445,41,Masculino,Tecnologia,6,Não,7922,5,0
+EMP_446,33,Masculino,Suporte Cliente,4,Não,5619,5,0
+EMP_447,19,Feminino,Tecnologia,4,Não,11181,5,0
+EMP_448,45,Masculino,Tecnologia,2,Sim,7670,2,0
+EMP_449,49,Masculino,Tecnologia,2,Sim,10953,3,1
+EMP_450,44,Feminino,Tecnologia,4,Não,9720,4,0
+EMP_451,37,Masculino,Vendas,5,Não,7210,4,0
+EMP_452,41,Feminino,Tecnologia,8,Sim,7952,1,1
+EMP_453,29,Feminino,Tecnologia,6,Não,9897,4,0
+EMP_454,52,Masculino,Suporte Cliente,4,Não,6973,2,1
+EMP_455,50,Masculino,Tecnologia,7,Não,9475,2,0
+EMP_456,50,Feminino,Suporte Cliente,8,Sim,4657,3,1
+EMP_457,54,Feminino,Vendas,2,Não,7041,5,0
+EMP_458,29,Masculino,Tecnologia,7,Não,10167,4,0
+EMP_459,20,Feminino,Vendas,2,Não,7575,5,0
+EMP_460,18,Masculino,Vendas,2,Não,7664,4,0
+EMP_461,50,Feminino,Tecnologia,8,Não,10466,3,0
+EMP_462,57,Masculino,RH,2,Não,6053,4,0
+EMP_463,27,Feminino,Vendas,9,Sim,4787,1,0
+EMP_464,46,Feminino,Tecnologia,1,Não,9141,4,0
+EMP_465,30,Feminino,Suporte Cliente,9,Não,6217,5,0
+EMP_466,29,Masculino,Vendas,1,Não,8354,4,1
+EMP_467,48,Masculino,Tecnologia,10,Sim,8947,2,1
+EMP_468,19,Masculino,Tecnologia,10,Sim,9413,1,1
+EMP_469,52,Masculino,Tecnologia,2,Não,8107,5,0
+EMP_470,40,Masculino,Vendas,6,Não,4956,5,0
+EMP_471,34,Feminino,Tecnologia,6,Não,9264,2,0
+EMP_472,43,Masculino,Suporte Cliente,1,Não,4225,4,0
+EMP_473,25,Masculino,Tecnologia,7,Não,8735,4,1
+EMP_474,46,Feminino,Vendas,8,Não,5529,5,0
+EMP_475,43,Feminino,Suporte Cliente,2,Não,5671,3,0
+EMP_476,27,Feminino,Vendas,8,Não,6923,5,0
+EMP_477,43,Feminino,Tecnologia,9,Não,11462,5,0
+EMP_478,51,Masculino,Vendas,6,Sim,4946,3,0
+EMP_479,58,Masculino,RH,5,Não,4834,5,0
+EMP_480,24,Feminino,Tecnologia,9,Não,10677,2,0
+EMP_481,21,Feminino,Tecnologia,9,Sim,11222,3,1
+EMP_482,28,Masculino,Vendas,1,Sim,5310,3,1
+EMP_483,46,Feminino,Tecnologia,3,Sim,8924,1,1
+EMP_484,53,Masculino,Suporte Cliente,9,Sim,6167,3,0
+EMP_485,42,Masculino,RH,2,Sim,5411,1,0
+EMP_486,38,Masculino,Tecnologia,4,Não,8458,3,0
+EMP_487,53,Feminino,Tecnologia,4,Não,8975,3,0
+EMP_488,27,Feminino,Tecnologia,2,Não,10396,3,0
+EMP_489,54,Masculino,Suporte Cliente,3,Sim,3808,1,1
+EMP_490,26,Feminino,Tecnologia,3,Sim,8478,1,1
+EMP_491,41,Masculino,Tecnologia,1,Não,11472,3,0
+EMP_492,52,Masculino,Tecnologia,6,Não,9963,5,0
+EMP_493,52,Feminino,Tecnologia,8,Não,8225,5,0
+EMP_494,53,Feminino,Vendas,3,Não,8075,2,0
+EMP_495,35,Feminino,Tecnologia,5,Não,10001,5,0
+EMP_496,56,Feminino,Tecnologia,1,Sim,10862,1,1
+EMP_497,49,Feminino,Suporte Cliente,10,Não,6605,3,0
+EMP_498,41,Feminino,Vendas,7,Sim,5716,1,1
+EMP_499,40,Masculino,Tecnologia,10,Não,9697,4,0
+EMP_500,49,Masculino,Tecnologia,1,Não,9403,4,0
+EMP_501,54,Masculino,Tecnologia,9,Sim,10306,4,1
+EMP_502,29,Masculino,Vendas,8,Sim,5278,2,1
+EMP_503,30,Feminino,Tecnologia,7,Sim,8472,3,0
+EMP_504,40,Masculino,Tecnologia,10,Não,10310,3,0
+EMP_505,42,Masculino,Tecnologia,7,Sim,10549,1,1
+EMP_506,52,Masculino,Tecnologia,5,Não,9038,3,0
+EMP_507,58,Feminino,Tecnologia,5,Sim,8916,3,0
+EMP_508,47,Masculino,Suporte Cliente,5,Não,6387,3,0
+EMP_509,34,Feminino,Vendas,1,Não,6623,3,0
+EMP_510,37,Masculino,Suporte Cliente,8,Não,3598,4,0
+EMP_511,42,Masculino,Tecnologia,1,Não,10841,5,0
+EMP_512,39,Feminino,Vendas,4,Sim,4724,1,1
+EMP_513,30,Feminino,Vendas,9,Sim,6053,4,0
+EMP_514,36,Masculino,Tecnologia,9,Não,9660,4,0
+EMP_515,53,Feminino,Suporte Cliente,5,Não,5298,5,0
+EMP_516,29,Feminino,Tecnologia,4,Não,10804,3,0
+EMP_517,58,Masculino,Suporte Cliente,3,Sim,3840,1,0
+EMP_518,36,Feminino,Tecnologia,3,Sim,9314,1,1
+EMP_519,29,Feminino,Tecnologia,5,Sim,8213,1,1
+EMP_520,26,Feminino,Vendas,10,Não,5606,4,0
+EMP_521,24,Feminino,Tecnologia,1,Sim,7624,2,0
+EMP_522,45,Feminino,Tecnologia,5,Não,10746,3,0
+EMP_523,31,Feminino,Vendas,6,Sim,5592,1,0
+EMP_524,48,Feminino,Vendas,7,Não,7618,5,0
+EMP_525,36,Feminino,Tecnologia,9,Sim,10431,4,0
+EMP_526,33,Feminino,Tecnologia,3,Não,8779,4,0
+EMP_527,22,Feminino,RH,2,Não,5750,4,0
+EMP_528,52,Feminino,RH,3,Sim,4029,3,0
+EMP_529,29,Masculino,Tecnologia,9,Não,9828,4,0
+EMP_530,42,Feminino,Tecnologia,7,Não,10471,5,0
+EMP_531,38,Feminino,Tecnologia,9,Não,9517,4,0
+EMP_532,53,Masculino,Suporte Cliente,2,Não,6308,5,0
+EMP_533,40,Feminino,Vendas,5,Sim,7819,2,1
+EMP_534,33,Masculino,Tecnologia,4,Não,9915,3,0
+EMP_535,56,Masculino,Suporte Cliente,2,Sim,3494,3,1
+EMP_536,59,Feminino,Tecnologia,9,Sim,10596,4,1
+EMP_537,56,Masculino,Tecnologia,9,Não,9109,3,0
+EMP_538,31,Feminino,Tecnologia,6,Sim,8217,3,1
+EMP_539,48,Feminino,Vendas,6,Não,8061,5,0
+EMP_540,22,Masculino,Tecnologia,8,Não,8516,3,0
+EMP_541,52,Masculino,Tecnologia,6,Não,11065,5,0
+EMP_542,40,Masculino,Vendas,1,Não,5837,2,1
+EMP_543,46,Feminino,Vendas,4,Sim,5105,4,0
+EMP_544,28,Feminino,Suporte Cliente,7,Sim,3374,3,1
+EMP_545,35,Feminino,Vendas,2,Não,7186,2,0
+EMP_546,29,Masculino,Tecnologia,9,Sim,9460,1,1
+EMP_547,26,Feminino,Vendas,8,Sim,5548,4,1
+EMP_548,27,Masculino,RH,8,Não,5357,5,0
+EMP_549,34,Feminino,Vendas,7,Não,7926,4,0
+EMP_550,55,Masculino,Tecnologia,4,Não,7615,4,0
+EMP_551,24,Feminino,Suporte Cliente,2,Sim,5095,1,0
+EMP_552,30,Masculino,Suporte Cliente,3,Não,6809,4,0
+EMP_553,57,Feminino,Vendas,6,Sim,6301,1,1
+EMP_554,59,Masculino,Suporte Cliente,5,Sim,5146,1,1
+EMP_555,26,Feminino,Tecnologia,8,Não,8982,4,0
+EMP_556,44,Feminino,Tecnologia,6,Não,9046,4,0
+EMP_557,19,Masculino,Vendas,6,Não,6120,2,0
+EMP_558,22,Feminino,Vendas,1,Sim,6952,1,1
+EMP_559,46,Feminino,Tecnologia,4,Não,10785,5,1
+EMP_560,54,Masculino,Tecnologia,5,Não,8184,3,0
+EMP_561,55,Masculino,Tecnologia,3,Não,10450,4,0
+EMP_562,36,Feminino,Tecnologia,9,Não,10050,4,0
+EMP_563,25,Masculino,Suporte Cliente,1,Não,6792,5,0
+EMP_564,18,Feminino,Vendas,6,Não,5971,4,0
+EMP_565,39,Masculino,Tecnologia,6,Não,10441,4,0
+EMP_566,34,Feminino,Vendas,10,Não,6099,5,0
+EMP_567,24,Masculino,Suporte Cliente,5,Não,5305,4,0
+EMP_568,42,Feminino,Tecnologia,5,Não,10391,3,0
+EMP_569,21,Feminino,RH,10,Não,6168,2,0
+EMP_570,53,Feminino,Vendas,5,Não,5309,4,0
+EMP_571,23,Feminino,Vendas,6,Sim,5477,2,1
+EMP_572,48,Masculino,Vendas,8,Não,6601,3,0
+EMP_573,36,Feminino,Vendas,2,Não,7566,5,0
+EMP_574,56,Masculino,Vendas,6,Não,5854,2,1
+EMP_575,44,Masculino,Suporte Cliente,1,Sim,3783,3,1
+EMP_576,27,Masculino,Vendas,4,Não,4740,3,0
+EMP_577,43,Masculino,Vendas,10,Sim,6278,1,1
+EMP_578,36,Feminino,Suporte Cliente,3,Não,4553,5,0
+EMP_579,56,Feminino,Tecnologia,9,Não,7982,2,0
+EMP_580,20,Masculino,Suporte Cliente,3,Não,4012,4,0
+EMP_581,30,Masculino,Vendas,6,Não,4686,3,0
+EMP_582,45,Feminino,Tecnologia,1,Não,9381,5,0
+EMP_583,37,Masculino,Vendas,6,Não,7203,5,1
+EMP_584,45,Masculino,Vendas,4,Sim,6809,2,0
+EMP_585,25,Masculino,Suporte Cliente,8,Não,3952,4,0
+EMP_586,58,Feminino,Vendas,9,Não,5887,4,0
+EMP_587,56,Feminino,Tecnologia,4,Não,7990,5,0
+EMP_588,18,Masculino,Tecnologia,10,Não,7930,4,0
+EMP_589,20,Masculino,Tecnologia,10,Não,7738,3,0
+EMP_590,30,Feminino,Suporte Cliente,6,Sim,5351,4,0
+EMP_591,45,Feminino,Vendas,1,Não,6845,2,1
+EMP_592,42,Masculino,Tecnologia,4,Não,7575,5,0
+EMP_593,50,Feminino,RH,7,Não,7771,2,1
+EMP_594,55,Masculino,Tecnologia,1,Não,8856,4,0
+EMP_595,23,Masculino,RH,8,Sim,5923,1,1
+EMP_596,49,Feminino,Vendas,10,Sim,7546,1,1
+EMP_597,38,Masculino,Tecnologia,6,Não,9281,4,0
+EMP_598,33,Feminino,Vendas,5,Não,7189,5,0
+EMP_599,38,Masculino,Tecnologia,10,Sim,11045,1,0
+EMP_600,28,Masculino,RH,9,Não,4826,3,0
+EMP_601,54,Feminino,Vendas,2,Não,8494,3,0
+EMP_602,53,Masculino,Tecnologia,5,Não,9830,5,0
+EMP_603,52,Feminino,Vendas,6,Não,5090,4,0
+EMP_604,36,Masculino,Tecnologia,7,Sim,9619,1,1
+EMP_605,37,Masculino,Tecnologia,5,Sim,10834,2,0
+EMP_606,35,Masculino,RH,9,Não,6750,5,0
+EMP_607,58,Feminino,Tecnologia,1,Não,9402,5,0
+EMP_608,31,Masculino,Tecnologia,7,Não,9410,5,0
+EMP_609,32,Feminino,Vendas,10,Não,5074,5,0
+EMP_610,48,Masculino,Vendas,7,Não,7547,2,0
+EMP_611,18,Feminino,Vendas,4,Não,5391,3,0
+EMP_612,20,Masculino,Vendas,9,Não,6559,4,0
+EMP_613,33,Feminino,Suporte Cliente,5,Não,3140,4,0
+EMP_614,40,Feminino,Tecnologia,4,Não,9289,4,0
+EMP_615,28,Feminino,Tecnologia,7,Sim,11126,1,1
+EMP_616,29,Feminino,Vendas,4,Não,4516,4,1
+EMP_617,27,Feminino,Suporte Cliente,3,Sim,4086,1,1
+EMP_618,49,Feminino,Tecnologia,9,Não,7752,2,1
+EMP_619,33,Masculino,Vendas,8,Não,4964,3,0
+EMP_620,25,Masculino,Tecnologia,1,Não,7875,4,0
+EMP_621,55,Feminino,Tecnologia,7,Não,9327,5,0
+EMP_622,29,Feminino,Vendas,9,Sim,7528,2,1
+EMP_623,41,Feminino,Tecnologia,8,Sim,8019,1,1
+EMP_624,45,Masculino,Tecnologia,8,Não,9360,5,0
+EMP_625,25,Masculino,Vendas,6,Sim,4589,2,1
+EMP_626,45,Masculino,RH,4,Não,4719,2,0
+EMP_627,53,Feminino,Suporte Cliente,8,Não,5851,4,0
+EMP_628,43,Masculino,Tecnologia,3,Não,10343,3,0
+EMP_629,25,Masculino,Tecnologia,9,Não,8129,5,0
+EMP_630,45,Masculino,Tecnologia,2,Sim,9384,2,1
+EMP_631,45,Masculino,Tecnologia,2,Não,10746,4,0
+EMP_632,54,Feminino,Tecnologia,7,Não,7575,2,0
+EMP_633,58,Masculino,Vendas,10,Sim,8184,3,1
+EMP_634,53,Feminino,Tecnologia,4,Não,8425,4,0
+EMP_635,44,Masculino,Suporte Cliente,10,Sim,6734,1,0
+EMP_636,34,Masculino,Tecnologia,8,Não,9947,4,0
+EMP_637,26,Masculino,Vendas,9,Não,6305,3,0
+EMP_638,50,Masculino,Suporte Cliente,7,Sim,3969,4,0
+EMP_639,37,Masculino,Vendas,5,Não,5594,4,0
+EMP_640,30,Masculino,Vendas,8,Não,6528,4,0
+EMP_641,45,Feminino,Vendas,4,Não,7751,5,0
+EMP_642,46,Masculino,Tecnologia,2,Não,10695,4,0
+EMP_643,30,Feminino,Suporte Cliente,6,Não,4404,4,0
+EMP_644,52,Feminino,Tecnologia,9,Sim,10864,1,1
+EMP_645,23,Feminino,Vendas,1,Sim,7344,1,1
+EMP_646,35,Masculino,Suporte Cliente,10,Sim,3194,2,1
+EMP_647,22,Masculino,Suporte Cliente,7,Não,6982,3,0
+EMP_648,42,Masculino,Suporte Cliente,10,Não,3227,5,0
+EMP_649,19,Masculino,Vendas,9,Não,8002,3,0
+EMP_650,27,Feminino,Tecnologia,10,Não,8959,5,0
+EMP_651,47,Masculino,RH,9,Sim,7858,2,1
+EMP_652,22,Masculino,Suporte Cliente,10,Não,3460,5,0
+EMP_653,50,Feminino,Vendas,3,Sim,5117,3,1
+EMP_654,18,Feminino,Vendas,5,Sim,7592,3,0
+EMP_655,35,Feminino,Tecnologia,8,Sim,7563,3,1
+EMP_656,49,Masculino,Suporte Cliente,8,Não,5212,4,0
+EMP_657,28,Masculino,Tecnologia,4,Sim,9574,3,0
+EMP_658,38,Masculino,Tecnologia,1,Sim,10882,1,1
+EMP_659,43,Masculino,Vendas,1,Sim,7559,3,0
+EMP_660,42,Masculino,Tecnologia,4,Sim,7784,1,1
+EMP_661,39,Masculino,Suporte Cliente,6,Não,4683,4,0
+EMP_662,44,Masculino,Tecnologia,8,Não,9828,4,0
+EMP_663,30,Masculino,Suporte Cliente,6,Não,3837,4,0
+EMP_664,50,Masculino,RH,9,Não,4830,3,0
+EMP_665,51,Feminino,Vendas,9,Sim,5687,1,1
+EMP_666,58,Feminino,Tecnologia,2,Não,11469,4,0
+EMP_667,52,Feminino,Vendas,10,Sim,7465,4,1
+EMP_668,18,Masculino,Suporte Cliente,1,Sim,3223,1,0
+EMP_669,38,Masculino,Tecnologia,2,Sim,8283,1,0
+EMP_670,23,Masculino,Tecnologia,5,Sim,10717,3,1
+EMP_671,45,Feminino,Suporte Cliente,4,Sim,6012,1,1
+EMP_672,34,Feminino,Tecnologia,4,Não,8449,3,0
+EMP_673,22,Masculino,Suporte Cliente,9,Não,6939,4,0
+EMP_674,48,Feminino,Tecnologia,8,Sim,10601,2,0
+EMP_675,22,Masculino,Vendas,6,Sim,4544,3,0
+EMP_676,55,Masculino,Tecnologia,1,Não,9310,4,0
+EMP_677,20,Feminino,Suporte Cliente,2,Sim,3470,3,0
+EMP_678,40,Feminino,Tecnologia,6,Sim,9581,3,1
+EMP_679,54,Feminino,Suporte Cliente,2,Não,5700,4,0
+EMP_680,54,Feminino,Suporte Cliente,10,Sim,6498,2,1
+EMP_681,27,Masculino,Vendas,5,Sim,5329,1,0
+EMP_682,27,Feminino,RH,5,Não,5909,5,0
+EMP_683,36,Masculino,Vendas,6,Sim,6768,1,1
+EMP_684,34,Feminino,Vendas,6,Não,6391,3,0
+EMP_685,38,Masculino,Vendas,6,Não,7081,4,0
+EMP_686,31,Feminino,Suporte Cliente,2,Sim,3691,2,0
+EMP_687,26,Masculino,Tecnologia,10,Não,8890,5,0
+EMP_688,18,Feminino,Vendas,3,Não,5431,4,0
+EMP_689,30,Masculino,Tecnologia,6,Sim,8340,3,0
+EMP_690,21,Feminino,Tecnologia,8,Não,11314,5,0
+EMP_691,18,Masculino,Vendas,1,Sim,7558,3,1
+EMP_692,57,Masculino,Suporte Cliente,1,Não,4938,3,0
+EMP_693,49,Masculino,Suporte Cliente,2,Sim,4573,2,1
+EMP_694,51,Masculino,Tecnologia,6,Não,10129,4,0
+EMP_695,45,Feminino,RH,9,Sim,7187,1,1
+EMP_696,48,Masculino,Tecnologia,4,Não,9786,2,0
+EMP_697,25,Feminino,RH,3,Sim,7406,1,1
+EMP_698,56,Masculino,Tecnologia,8,Não,9988,5,0
+EMP_699,43,Masculino,Tecnologia,10,Não,7647,4,0
+EMP_700,51,Feminino,Vendas,9,Não,5532,4,0
+EMP_701,20,Feminino,Suporte Cliente,5,Não,4311,3,0
+EMP_702,29,Masculino,Tecnologia,9,Não,7887,5,0
+EMP_703,18,Feminino,Vendas,2,Não,7621,5,0
+EMP_704,22,Feminino,Vendas,3,Não,6373,4,0
+EMP_705,47,Masculino,Tecnologia,7,Sim,11088,1,1
+EMP_706,47,Feminino,Tecnologia,7,Não,8415,2,1
+EMP_707,34,Feminino,Tecnologia,6,Não,9378,2,1
+EMP_708,40,Feminino,Suporte Cliente,6,Não,5685,4,0
+EMP_709,32,Masculino,Vendas,2,Não,8158,5,0
+EMP_710,54,Feminino,Tecnologia,10,Não,11248,5,0
+EMP_711,38,Masculino,Vendas,6,Sim,4777,4,1
+EMP_712,31,Masculino,Suporte Cliente,4,Não,4977,5,0
+EMP_713,19,Masculino,Suporte Cliente,3,Não,4859,5,0
+EMP_714,28,Masculino,Tecnologia,2,Não,10536,3,0
+EMP_715,56,Feminino,Tecnologia,1,Não,10871,4,0
+EMP_716,55,Feminino,Tecnologia,5,Não,9325,5,0
+EMP_717,51,Feminino,Tecnologia,2,Não,10136,4,0
+EMP_718,55,Masculino,Suporte Cliente,2,Não,4833,5,0
+EMP_719,51,Masculino,Tecnologia,7,Não,10196,5,0
+EMP_720,35,Masculino,Tecnologia,8,Sim,8117,2,1
+EMP_721,47,Feminino,Tecnologia,10,Não,9130,5,0
+EMP_722,32,Masculino,Suporte Cliente,8,Não,5182,5,0
+EMP_723,44,Feminino,Tecnologia,4,Sim,8079,3,1
+EMP_724,51,Feminino,Vendas,1,Sim,5670,1,1
+EMP_725,55,Masculino,Tecnologia,7,Não,7989,2,0
+EMP_726,50,Feminino,Suporte Cliente,1,Sim,5525,1,1
+EMP_727,41,Masculino,Vendas,4,Não,5682,4,0
+EMP_728,32,Feminino,Vendas,8,Não,4883,3,1
+EMP_729,47,Feminino,Vendas,2,Não,4662,2,1
+EMP_730,59,Masculino,Tecnologia,6,Não,9988,3,0
+EMP_731,34,Masculino,Tecnologia,6,Sim,9376,1,1
+EMP_732,22,Feminino,Tecnologia,9,Não,8712,5,0
+EMP_733,46,Feminino,Tecnologia,5,Não,9962,5,0
+EMP_734,21,Masculino,Tecnologia,10,Não,8862,4,0
+EMP_735,27,Feminino,Tecnologia,4,Sim,9130,2,1
+EMP_736,34,Feminino,Suporte Cliente,5,Não,4204,5,0
+EMP_737,27,Feminino,Tecnologia,10,Sim,7787,1,1
+EMP_738,34,Masculino,RH,5,Sim,5857,1,1
+EMP_739,37,Feminino,Tecnologia,8,Sim,7686,3,0
+EMP_740,41,Feminino,Vendas,10,Sim,6407,2,0
+EMP_741,22,Masculino,Tecnologia,8,Não,8661,4,0
+EMP_742,51,Masculino,Tecnologia,2,Sim,7629,3,1
+EMP_743,23,Feminino,Tecnologia,7,Não,9741,4,0
+EMP_744,19,Masculino,Vendas,8,Não,6863,4,0
+EMP_745,30,Feminino,Vendas,6,Não,8356,3,0
+EMP_746,28,Masculino,Suporte Cliente,5,Sim,4887,3,0
+EMP_747,40,Masculino,Vendas,9,Não,4643,2,0
+EMP_748,33,Feminino,Suporte Cliente,3,Não,3015,5,0
+EMP_749,48,Masculino,Vendas,10,Não,7873,4,0
+EMP_750,28,Masculino,Tecnologia,4,Sim,9970,2,1
+EMP_751,33,Masculino,Tecnologia,9,Não,7744,4,0
+EMP_752,25,Feminino,Tecnologia,6,Não,8426,4,0
+EMP_753,21,Masculino,Tecnologia,8,Não,10678,4,0
+EMP_754,57,Masculino,Vendas,7,Sim,7659,3,0
+EMP_755,21,Feminino,Vendas,2,Não,6676,5,0
+EMP_756,42,Masculino,Tecnologia,3,Sim,8406,2,1
+EMP_757,20,Feminino,Tecnologia,1,Sim,8386,2,1
+EMP_758,49,Masculino,RH,9,Não,4340,3,0
+EMP_759,20,Feminino,Suporte Cliente,7,Sim,5051,2,1
+EMP_760,44,Masculino,Suporte Cliente,1,Sim,6398,3,1
+EMP_761,46,Feminino,Suporte Cliente,3,Sim,4433,1,1
+EMP_762,49,Masculino,Tecnologia,4,Não,11450,3,1
+EMP_763,36,Masculino,Vendas,4,Não,4805,4,0
+EMP_764,38,Masculino,Suporte Cliente,5,Não,3907,3,0
+EMP_765,22,Masculino,Tecnologia,3,Não,10154,3,0
+EMP_766,35,Masculino,Tecnologia,3,Sim,11292,4,0
+EMP_767,45,Masculino,Vendas,1,Não,7796,4,0
+EMP_768,59,Feminino,Tecnologia,7,Não,8871,3,0
+EMP_769,39,Masculino,Tecnologia,10,Sim,10539,3,0
+EMP_770,38,Masculino,Suporte Cliente,1,Não,3320,5,1
+EMP_771,23,Feminino,Tecnologia,2,Não,8058,4,0
+EMP_772,18,Feminino,Tecnologia,4,Sim,8704,2,1
+EMP_773,22,Masculino,RH,4,Sim,6665,3,0
+EMP_774,58,Masculino,Vendas,5,Sim,7258,2,1
+EMP_775,29,Masculino,Tecnologia,2,Sim,8909,2,1
+EMP_776,43,Feminino,Vendas,4,Não,6141,5,0
+EMP_777,51,Feminino,Tecnologia,1,Não,11363,4,0
+EMP_778,31,Masculino,Suporte Cliente,2,Não,6843,3,0
+EMP_779,43,Feminino,Vendas,1,Não,5631,4,0
+EMP_780,44,Feminino,Suporte Cliente,10,Sim,5578,2,1
+EMP_781,26,Feminino,Vendas,10,Não,6957,5,0
+EMP_782,43,Feminino,Suporte Cliente,4,Não,6367,4,0
+EMP_783,39,Masculino,Suporte Cliente,4,Não,3817,2,1
+EMP_784,47,Masculino,Suporte Cliente,7,Não,4194,4,1
+EMP_785,34,Masculino,Vendas,10,Não,7902,4,0
+EMP_786,43,Masculino,RH,9,Não,6540,4,0
+EMP_787,53,Masculino,Tecnologia,9,Não,10766,4,0
+EMP_788,18,Feminino,Tecnologia,5,Sim,7511,2,1
+EMP_789,25,Masculino,Suporte Cliente,10,Sim,3194,2,1
+EMP_790,52,Masculino,Vendas,1,Sim,7037,4,1
+EMP_791,32,Masculino,Suporte Cliente,1,Sim,5842,2,1
+EMP_792,39,Feminino,Vendas,6,Não,7428,5,0
+EMP_793,31,Masculino,Tecnologia,2,Não,9729,4,0
+EMP_794,43,Masculino,Tecnologia,8,Não,10509,4,0
+EMP_795,45,Masculino,Vendas,9,Não,8388,5,0
+EMP_796,40,Masculino,Vendas,4,Não,5155,3,0
+EMP_797,31,Feminino,Vendas,5,Sim,6421,4,1
+EMP_798,41,Feminino,Tecnologia,8,Sim,10887,2,1
+EMP_799,19,Masculino,Tecnologia,3,Não,10241,2,1
+EMP_800,43,Feminino,Tecnologia,5,Não,9577,5,0
