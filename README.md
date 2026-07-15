@@ -32,14 +32,14 @@ No mercado corporativo atual, a perda constante de talentos chave (Turnover) ger
 O projeto foi estruturado utilizando as melhores práticas de organização de diretórios para garantir escalabilidade e fácil manutenção:
 
 * **diagnostico-turnover-people-analytics/**
-    * **📂 notebooks/**
+    * ** notebooks/**
         * `analise_turnover_e_modelagem.ipynb` *(Jupyter Notebook com engenharia de dados, gráficos e queries SQL)*
-    * **📂 data/**
+    * ** data/**
         * `db_techsolutions_hr.db` *(Banco de dados relacional SQLite oficial da TechSolutions)*
         * `dados_rh_brutos.csv` *(Base bruta original com inconsistências simuladas)*
         * `dim_colaboradores.csv` *(Tabela dimensão tratada e exportada)*
         * `fato_engajamento.csv` *(Tabela fato tratada e exportada)*
-    * **📂 dashboards/**
+    * ** dashboards/**
         * `dashboard_people_analytics.pbix` *(Painel executivo e interativo do Power BI)*
 
 ---
